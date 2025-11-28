@@ -1,0 +1,39 @@
+{
+  "name": "real-estate-deal-finder",
+  "version": "1.0.0",
+  "description": "AI-Powered Real Estate Deal Finder",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "phase1": "ts-node src/index.ts",
+    "phase2": "ts-node src/phase2.ts",
+    "phase3": "ts-node src/phase3.ts",
+    "phase4": "ts-node src/phase4.ts"
+  },
+  "keywords": [
+    "real-estate",
+    "scraper",
+    "ai",
+    "gemini",
+    "playwright"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "playwright": "^1.57.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

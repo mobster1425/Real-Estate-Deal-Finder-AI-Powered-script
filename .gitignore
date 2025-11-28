@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.example
+
+# Project docs (local only)
+CLAUDE.md
+PRD-1.md
+progress.md
+
+# Debug files
+data/debug*.html
+data/debug*.png
+
+# OS files
+.DS_Store
